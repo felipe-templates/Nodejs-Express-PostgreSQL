@@ -1,0 +1,26 @@
+{
+  "entryFile": "src/app.ts",
+  "noImplicitAdditionalProperties": "throw-on-extras",
+  "controllerPathGlobs": ["src/**/*[cC]ontroller.ts"],
+  "spec": {
+    "outputDirectory": "src/api/_generated/swagger",
+    "specVersion": 3,
+    "securityDefinitions": {
+      "jwt": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "JWT",
+        "in": "header",
+        "name": "Authorization"
+      }
+    }
+  },
+  "routes": {
+    "routesDir": "src/api/_generated",
+    "iocModule": "src/core/ioc/tsoa.ioc"
+  },
+  "swagger": {
+    "outputDirectory": "src/_generated/swagger",
+    "specVersion": 3
+  }
+}

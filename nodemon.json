@@ -1,0 +1,6 @@
+{
+  "watch": ["src", "tsoa.json"],
+  "ext": "ts,json",
+  "ignore": ["src/api/_generated/**", "node_modules/**"],
+  "exec": "bash -lc 'npx tsoa spec-and-routes && ts-node src/app.ts'"
+}
